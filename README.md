@@ -1,7 +1,8 @@
-<img width="512" height="512" alt="icon" src="https://github.com/user-attachments/assets/133b4f5b-b29f-4efb-b33d-03cb1194c3e7" />
-# PowBox — 轻量便携的本地桌面图库
-
-交流群：756754216
+<div align="center">
+  <img width="96" height="96" alt="PowBox Logo" src="https://github.com/user-attachments/assets/133b4f5b-b29f-4efb-b33d-03cb1194c3e7" />
+  <h1>PowBox — 轻量便携的本地桌面图库</h1>
+  <p>交流群：756754216</p>
+</div>
 
 > 一款专为插画收藏、AI 跑图作品与海量日常图片打造的离线桌面图库工具。  
 > **不上传云端、不破坏原目录结构、打开即看、顺滑轻巧。**
