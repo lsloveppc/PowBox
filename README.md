@@ -1,3 +1,4 @@
+<img width="512" height="512" alt="icon" src="https://github.com/user-attachments/assets/133b4f5b-b29f-4efb-b33d-03cb1194c3e7" />
 # PowBox — 轻量便携的本地桌面图库
 
 交流群：756754216
